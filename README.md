@@ -1,5 +1,18 @@
 # Fitness Tracker
 
+**A phone-first workout and nutrition tracker with an AI coach, for people who lift and want to log training and food in one place.**
+
+*Demo:* there is no public hosted demo (it needs your own Anthropic key for the AI features). Run it locally in two minutes, see [Run it](#run-it).
+
+<p>
+<img src="docs/home-screen.png" width="260" alt="Home screen: today's plan, nutrition progress, AI coach">
+<img src="docs/workout-screen.png" width="260" alt="Workout screen">
+</p>
+
+_Screenshots are the real app, taken from a fresh install with no data logged yet._
+
+*Built by directing AI (Claude); I design, test and run it.*
+
 A phone-first workout and nutrition tracker I built for my own training, with an AI coach on top.
 
 Built with Next.js 14, TypeScript and Tailwind CSS. It installs on a phone like an app (PWA) and keeps your data on the device.
